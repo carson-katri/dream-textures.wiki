@@ -1,5 +1,3 @@
-# Inpaint/Outpaint
-
 This guide shows how to use both [inpainting](#inpainting) and [outpainting](#outpainting).
 
 > For both inpainting and outpainting you *must* use a model fine-tuned for inpainting, such as `stabilityai/stable-diffusion-2-inpainting`. Follow the instructions to [download a model](setup.md#download-a-model).
@@ -35,7 +33,7 @@ Outpainting refers to extending an image beyond its original size. Use an inpain
 3. Enable *Source Image*, select the *Open Image* source and the *Outpaint* action
 4. Set the origin of the outpaint. See [Choosing an Origin](#choosing-an-origin) for more info.
 
-### Choosing an Origin
+## Choosing an Origin
 The top left corner of the image is (0, 0), with the bottom right corner being the (width, height).
 
 You should always include overlap or the outpaint will be completely unrelated to the original. The add-on will warn you if you do not include any.

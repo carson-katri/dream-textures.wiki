@@ -1,10 +1,8 @@
-# Setting Up a Development Environment
-
 With the following steps, you can start contributing to Dream Textures.
 
 These steps can also be used to setup the add-on on Linux.
 
-## Cloning
+# Cloning
 
 A basic knowledge of Git will be necessary to contribute. To start, clone the repository:
 
@@ -16,7 +14,7 @@ git clone https://github.com/carson-katri/dream-textures.git dream_textures
 
 This will clone the repository into the `dream_textures` folder.
 
-## Installing to Blender
+# Installing to Blender
 
 You can install the add-on to Blender in multiple ways. The easiest way is to copy the folder into the add-ons directory.
 
@@ -35,7 +33,7 @@ If you can't find the add-on folder, you can look at another third-party add-on 
 
 ![A screenshot highlighting the add-on directory in Blender preferences](assets/development_environment/locating_addons.png)
 
-### Using Visual Studio Code
+## Using Visual Studio Code
 
 > This is not necessary if you won't be making any changes to Dream Textures or prefer a different IDE.
 
@@ -51,7 +49,7 @@ Then choose which Blender installation to use.
 
 Blender will now start up with the add-on installed. You can verify this by going to Blender's preferences and searching for *Dream Textures*.
 
-## Installing Dependencies
+# Installing Dependencies
 
 When installing from source, the dependencies are not included. You can install them from Blender's preferences.
 
@@ -63,7 +61,7 @@ Then, use the *Developer Tools* section to install the dependencies.
 
 ![](assets/development_environment/install_dependencies.png)
 
-### Installing Dependencies Manually
+## Installing Dependencies Manually
 
 In some cases, the *Install Dependencies* tool may not work. In this case, you can install the dependencies from the command line.
 
@@ -97,13 +95,13 @@ All of the packages *must* be installed to `dream_textures/.python_dependencies`
 /snap/blender/3132/3.4/python/bin/python3.10 -m pip install -r requirements/win-linux-cuda.txt --target .python_dependencies
 ```
 
-## Using the Add-on
+# Using the Add-on
 
 Once you have the dependencies installed, the add-on will become fully usable. Continue setting up as described in the [setup guide](./SETUP.md).
 
-## Common Issues
+# Common Issues
 
-### macOS
+## macOS
 
 1. On Apple Silicon, with the `requirements-dream-studio.txt` you may run into an error with gRPC using an incompatible binary. If so, please use the following command to install the correct gRPC version:
 ```sh

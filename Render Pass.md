@@ -1,4 +1,3 @@
-# Render Pass
 A custom 'Dream Textures' render pass is available for Cycles. This allows you to run Dream Textures on the render result each time the scene is rendered. It works with animations as well, and can be used to perform style transfer on each frame of an animation.
 
 > The render pass and Cycles will both use significant amounts of VRAM depending on the scene. You can use the CPU to render on Cycles to save resources for Dream Textures.
@@ -26,18 +25,18 @@ Here's an example using only the *Depth* pass as input.
 
 ![](assets/render_pass/spinning_cube_animation.gif)
 
-## Controlling the Output
+# Controlling the Output
 
-### Depth
+## Depth
 Using a depth model and choosing *Pass Inputs* such as *Depth* or *Color and Depth* can go a long way in making the result closely match the geometry of your scene.
 
-### Noise Strength
+## Noise Strength
 The noise strength parameter is very important when using this render pass. It is the same as *Noise Strength* described in [Image Generation](IMAGE_GENERATION.md#modify). If you want your scene composition, colors, etc. to be preserved, use a lower strength value. If you want Stable Diffusion to take more control, use a higher strength value.
 
 This does not apply when using the *Depth* pass input and no color.
 
-### Seed
+## Seed
 Enabling *Random Seed* can give you some cool effects, and allow for more experimentation. However, if you are trying to do simple style transfer on an animation, using a consistent seed can help the animation be more coherent.
 
-## Animation
+# Animation
 You can animate most of the properties when using the render pass. Simply create keyframes as you typically would in Blender, and the properties will automatically be updated for each frame.
