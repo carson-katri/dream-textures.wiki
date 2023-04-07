@@ -31,3 +31,77 @@
   * [Iterations](https://github.com/carson-katri/dream-textures/wiki/Image-Generation#iterations)
 
 </details>
+<details>
+<summary>
+[[Inpaint and Outpaint]]
+</summary>
+
+* [Inpainting](https://github.com/carson-katri/dream-textures/wiki/Inpaint-and-Outpaint#inpainting)
+  * [Making Textures Seamless](https://github.com/carson-katri/dream-textures/wiki/Inpaint-and-Outpaint#making-textures-seamless)
+* [Outpainting](https://github.com/carson-katri/dream-textures/wiki/Inpaint-and-Outpaint#outpainting)
+  * [Choosing an Origin](https://github.com/carson-katri/dream-textures/wiki/Inpaint-and-Outpaint#choosing-an-origin)
+
+</details>
+<details>
+<summary>
+[[AI Upscaling]]
+</summary>
+
+* [Tile Size](https://github.com/carson-katri/dream-textures/wiki/AI-Upscaling#tile-size)
+
+</details>
+<details>
+<summary>
+[[History]]
+</summary>
+
+* [Prompt Import/Export](https://github.com/carson-katri/dream-textures/wiki/History#prompt-importexport)
+  * [Export](https://github.com/carson-katri/dream-textures/wiki/History#export)
+  * [Import](https://github.com/carson-katri/dream-textures/wiki/History#import)
+
+</details>
+<details>
+<summary>
+[[Texture Projection]]
+</summary>
+
+* [Selecting a Target](https://github.com/carson-katri/dream-textures/wiki/Texture-Projection#selecting-a-target)
+* [Prompting](https://github.com/carson-katri/dream-textures/wiki/Texture-Projection#prompting)
+* [Project Dream Texture](https://github.com/carson-katri/dream-textures/wiki/Texture-Projection#project-dream-texture)
+
+</details>
+<details>
+<summary>
+[[Render Engine]]
+</summary>
+
+* TODO
+
+</details>
+<details>
+<summary>
+[[Render Pass]]
+</summary>
+
+* [Controlling the Output](https://github.com/carson-katri/dream-textures/wiki/Render-Pass#controlling-the-output)
+  * [Depth](https://github.com/carson-katri/dream-textures/wiki/Render-Pass#depth)
+  * [Noise Strength](https://github.com/carson-katri/dream-textures/wiki/Render-Pass#noise-strength)
+  * [Seed](https://github.com/carson-katri/dream-textures/wiki/Render-Pass#seed)
+* [Animation](https://github.com/carson-katri/dream-textures/wiki/Render-Pass#animation)
+
+</details>
+<details>
+<summary>
+[[Setting Up a Development Environment]]
+</summary>
+
+* [Cloning](https://github.com/carson-katri/dream-textures/wiki/Setting-Up-a-Development-Environment#cloning)
+* [Installing to Blender](https://github.com/carson-katri/dream-textures/wiki/Setting-Up-a-Development-Environment#installing-to-blender)
+  * [Using Visual Studio Code](https://github.com/carson-katri/dream-textures/wiki/Setting-Up-a-Development-Environment#using-visual-studio-code)
+* [Installing Dependencies](https://github.com/carson-katri/dream-textures/wiki/Setting-Up-a-Development-Environment#installing-dependencies)
+  * [Installing Dependencies Manually](https://github.com/carson-katri/dream-textures/wiki/Setting-Up-a-Development-Environment#installing-dependencies-manually)
+* [Using the Add-on](https://github.com/carson-katri/dream-textures/wiki/Setting-Up-a-Development-Environment#using-the-add-on)
+* [Common Issues](https://github.com/carson-katri/dream-textures/wiki/Setting-Up-a-Development-Environment#common-issues)
+  * [macOS](https://github.com/carson-katri/dream-textures/wiki/Setting-Up-a-Development-Environment#macos)
+
+</details>
