@@ -58,7 +58,7 @@ Fit to width/height will ensure the image is contained within the configured siz
 The *Image Type* option has a few options:
 1. Color - Mixes the image with noise
 
-> The following options require a depth model to be selected, such as `stabilityai/stable-diffusion-2-depth`. Follow the instructions to [download a model](setup.md#download-a-model).
+> The following options require a depth model to be selected, such as `stabilityai/stable-diffusion-2-depth`. Follow the instructions to [[download a model|Setup#download-a-model]].
 
 2. Color and Generated Depth - Uses MiDaS to infer the depth of the initial image and includes it in the conditioning. Can give results that more closely match the composition of the source image.
 3. Color and Depth Map - Specify a secondary image to use as the depth map, instead of generating one with MiDaS.

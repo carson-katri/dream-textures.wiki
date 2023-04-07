@@ -37,7 +37,7 @@ If you can't find the add-on folder, you can look at another third-party add-on 
 
 > This is not necessary if you won't be making any changes to Dream Textures or prefer a different IDE.
 
-You can also install and debug the add-on with the [Blender Development]() extension for Visual Studio Code.
+You can also install and debug the add-on with the [Blender Development](https://marketplace.visualstudio.com/items?itemName=JacquesLucke.blender-development) extension for Visual Studio Code.
 
 Open the `dream_textures` folder in VS Code, open the command palette (Windows: <kbd>Shift</kbd> + <kbd>Ctrl</kbd> + <kbd>P</kbd>, macOS: <kbd>Shift</kbd> + <kbd>Command</kbd> + <kbd>P</kbd>), and search for the command `Blender: Start`.
 
@@ -97,7 +97,7 @@ All of the packages *must* be installed to `dream_textures/.python_dependencies`
 
 # Using the Add-on
 
-Once you have the dependencies installed, the add-on will become fully usable. Continue setting up as described in the [setup guide](./SETUP.md).
+Once you have the dependencies installed, the add-on will become fully usable. Continue setting up as described in the [[setup guide|Setup]].
 
 # Common Issues
 

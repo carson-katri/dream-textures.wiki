@@ -10,7 +10,7 @@ A custom 'Dream Textures' render pass is available for Cycles. This allows you t
 
 2. Enable the *Dream Textures* render pass, and enter a text prompt. You can also specify which pass inputs to use. Using depth information can help the rendered result match the scene geometry.
 
-> When using depth, you *must* select a depth model, such as `stabilityai/stable-diffusion-2-depth`. Follow the instructions to [download a model](setup.md#download-a-model).
+> When using depth, you *must* select a depth model, such as `stabilityai/stable-diffusion-2-depth`. Follow the instructions to [[download a model|Setup#download-a-model]].
 
 ![](assets/render_pass/pass_inputs.png)
 
@@ -31,7 +31,7 @@ Here's an example using only the *Depth* pass as input.
 Using a depth model and choosing *Pass Inputs* such as *Depth* or *Color and Depth* can go a long way in making the result closely match the geometry of your scene.
 
 ## Noise Strength
-The noise strength parameter is very important when using this render pass. It is the same as *Noise Strength* described in [Image Generation](IMAGE_GENERATION.md#modify). If you want your scene composition, colors, etc. to be preserved, use a lower strength value. If you want Stable Diffusion to take more control, use a higher strength value.
+The noise strength parameter is very important when using this render pass. It is the same as *Noise Strength* described in [[Image Generation|Image Generation#modify]]. If you want your scene composition, colors, etc. to be preserved, use a lower strength value. If you want Stable Diffusion to take more control, use a higher strength value.
 
 This does not apply when using the *Depth* pass input and no color.
 
