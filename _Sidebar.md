@@ -2,9 +2,7 @@
 
 <details>
 <summary>
-
-## [[Setup]]
-
+[[Setup]]
 </summary>
 
 * [Installation](https://github.com/carson-katri/dream-textures/wiki/Setup#installation)
@@ -17,9 +15,7 @@
 </details>
 <details>
 <summary>
-
-## [[Image Generation]]
-
+[[Image Generation]]
 </summary>
 
 * [Options](https://github.com/carson-katri/dream-textures/wiki/Image-Generation#options)
