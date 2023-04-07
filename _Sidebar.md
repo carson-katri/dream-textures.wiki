@@ -3,7 +3,7 @@
 <details>
 <summary>
 
-# [[Setup]]
+## [[Setup]]
 
 </summary>
 
