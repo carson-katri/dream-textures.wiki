@@ -1,3 +1,18 @@
+<table>
+<tr>
+<td>
+
+![](assets/render_engine/fruit_sketch.png)
+
+</td>
+<td>
+
+![](assets/render_engine/fruit.png)
+
+</td>
+</tr>
+</table>
+
 ## Project File: [grease_pencil.blend](sample_projects/grease_pencil.blend)
 > **Note**
 > This project requires the following models:
